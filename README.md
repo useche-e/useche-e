@@ -1,6 +1,6 @@
 # Edgar Useche
 
-Chemist background | PAssionate about Economy
+Chemist background | Passionate about Economy
 Systems thinker focused on automation, logistics, process optimization and Blockchain.
 
 ---
